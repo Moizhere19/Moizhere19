@@ -21,6 +21,12 @@ I like building things that actually run — scripts that work while nobody is w
 
 ## 📌 Featured projects
 
+### [MoizAi](https://github.com/Moizhere19/MoizAi)
+JavaScript tracker that skips duplicate listings and sends new matches to Discord.
+
+### [Pizzass](https://github.com/Moizhere19/Pizzass)
+Aptech team website project. I contributed to front-end development, UI design, and quality checks.
+
 ### [position-size-calculator](https://github.com/Moizhere19/position-size-calculator)
 Risk-based position sizing tool for traders — Python CLI (zero dependencies) + web calculator.
 Solves fees **inside** the risk budget, computes max safe leverage (liquidation = stop), R:R,
