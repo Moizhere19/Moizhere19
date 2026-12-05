@@ -24,6 +24,12 @@ I like building things that actually run — scripts that work while nobody is w
 ### [MoizAi](https://github.com/Moizhere19/MoizAi)
 JavaScript tracker that skips duplicate listings and sends new matches to Discord.
 
+### [AI News Summarizer](https://github.com/Moizhere19/ai-news-summarizer)
+Local RSS summarizer with a reproducible offline demo. [View a sample digest](https://github.com/Moizhere19/ai-news-summarizer/blob/main/examples/sample-digest.md) generated from fictional inputs.
+
+### [SoundStage](https://github.com/Moizhere19/soundstage)
+PHP and MariaDB music and video catalogue with a browser player. [Try the standalone preview locally](https://github.com/Moizhere19/soundstage#try-the-standalone-preview) with fictional tracks and synthesized audio.
+
 ### [Pizzass](https://github.com/Moizhere19/Pizzass)
 Aptech team website project. I contributed to front-end development, UI design, and quality checks.
 
